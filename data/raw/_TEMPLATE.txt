@@ -1,0 +1,9 @@
+TITLE: <full title of the document>
+AUTHOR: <author / diarist / correspondent name>
+DATE: <YYYY-MM-DD or best-known date>
+DOC_TYPE: <letter | diary | official_record | despatch | press_account>
+SOURCE_URL: <link to the archive/collection this came from>
+---
+<full plain text of the document goes here, one paragraph per line or
+blank-line separated. The chunker below the "---" line is what gets
+indexed; everything above it becomes citation metadata.>
