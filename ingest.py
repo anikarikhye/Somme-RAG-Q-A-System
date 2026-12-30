@@ -12,7 +12,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", default="data/raw")
     ap.add_argument("--index-path", default="index/store.pkl")
-    ap.add_argument("--embedding-backend", default="tfidf", choices=["tfidf", "sentence_transformer"])
+    ap.add_argument("--embedding-backend", default="tfidf", choices=["tfidf", "sentence_transformer", "bm25", "hybrid"])
     ap.add_argument("--chunk-chars", type=int, default=800)
     ap.add_argument("--overlap-sentences", type=int, default=2)
     args = ap.parse_args()

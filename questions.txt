@@ -1,0 +1,108 @@
+Q: When was Holmes's battalion due to attack High Wood?
+A: At eleven o'clock
+FILE: 10_new_source
+PROOF: Zero is at eleven. We go over then.
+
+Q: How long was the barrage meant to last in the charge Palmer watched?
+A: Five minutes
+FILE: 09_new_source
+PROOF: Five minutes the barrage or curtain of fire was to last
+
+Q: What did the tank Crème de Menthe capture?
+A: A sugar factory and many prisoners
+FILE: 09_new_source
+PROOF: And Crème de Menthe took the sugar factory and a lot of prisoners.
+
+Q: When was Liveing's platoon due to start its attack?
+A: 45 seconds after 7.30
+FILE: 08_new_source
+PROOF: was due to start at 7.30 plus 45 seconds
+
+Q: How many roads lead from Albert to the Somme battlefield?
+A: Four
+FILE: 07_new_source
+PROOF: From Albert four roads lead to the battlefield of the Somme
+Q: What did people call the statue on top of Albert's church?
+A: The diving Virgin
+FILE: 07_new_source
+PROOF: this diving Virgin
+
+Q: What animal ran past Liveing during the attack?
+A: A hare
+FILE: 08_new_source
+PROOF: a hare jumped up and rushed towards and past me
+
+Q: How many casualties did Palmer think the tanks prevented?
+A: About 25,000
+FILE: 09_new_source
+PROOF: I think that they saved twenty-five thousand casualties
+
+Q: How many Germans were estimated to be in High Wood and its supports?
+A: About ten thousand
+FILE: 10_new_source
+PROOF: There are estimated to be about ten thousand Germans
+
+Q: What did soldiers think of the internet?
+A: The sources don't say
+FILE: none
+PROOF: none
+
+Q: What did the battle first make the enemy realise?
+A: That he was beaten
+FILE: 07_new_source
+PROOF: the knowledge that he was beaten
+
+Q: What was the town of Albert built from?
+A: Red brick
+FILE: 07_new_source
+PROOF: small straggling town built of red brick
+
+Q: Which village near the line was never attacked in force?
+A: Hébuterne
+FILE: 07_new_source
+PROOF: was never the object of an attack in force
+
+Q: What pace were Liveing's men ordered to advance at?
+A: A walk
+FILE: 08_new_source
+PROOF: We had been told to walk
+
+Q: What colour did Liveing's breeches turn after he was wounded?
+A: Purple
+FILE: 08_new_source
+PROOF: from a khaki to a purple hue
+
+Q: How did Howell die?
+A: Killed by a shell
+FILE: 09_new_source
+PROOF: he was killed by a shell
+
+Q: Which village did a tank drive into with soldiers cheering?
+A: Flers
+FILE: 09_new_source
+PROOF: surrounded by cheering British soldiers
+
+Q: Could the Germans tow away a stranded tank?
+A: No
+FILE: 09_new_source
+PROOF: had no way of taking a tank to the rear
+
+Q: Who joined Holmes's battalion in every attack despite being a man of religion?
+A: The chaplain
+FILE: 10_new_source
+PROOF: He always went over the top with us
+
+Q: How badly was Company B hit at High Wood?
+A: Only 13 of 200 men were left
+FILE: 10_new_source
+PROOF: losing all but thirteen men out of two hundred
+
+Q: How long did the stalled tanks sit at the edge of the wood?
+A: Three days
+FILE: 10_new_source
+PROOF: remained there for three days unharmed
+
+Q: When the tanks reached the German trenches, what did many Germans do?
+A: Surrendered
+FILE: 10_new_source
+PROOF: whining "Mercy, kamarad."
